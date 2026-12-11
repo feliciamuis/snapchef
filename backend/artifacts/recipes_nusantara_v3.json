@@ -1,0 +1,2015 @@
+[
+  {
+    "id": "RCP-001",
+    "nama_resep": "Ayam Woku Belanga",
+    "daerah": "Khas Minahasa, Sulut",
+    "waktu_masak": "35 Menit",
+    "tag_rasa": "Pedas Level 4/5",
+    "bahan_utama": [
+      "ayam",
+      "tomat"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "kunyit",
+      "jahe",
+      "serai",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "daun kemangi",
+      "daun pandan",
+      "daun bawang",
+      "air jeruk nipis",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong daging ayam sesuai ukuran saji, cuci bersih, lalu lumuri air perasan jeruk nipis dan garam selama 10 menit.",
+      "Haluskan kasar bawang merah, bawang putih, cabai, kunyit, dan jahe, lalu memarkan batang serai serta simpulkan daun pandan.",
+      "Panaskan minyak goreng di wajan dengan api sedang, tumis bumbu halus bersama serai, daun pandan, dan daun jeruk hingga harum dan matang.",
+      "Masukkan potongan ayam, aduk hingga berubah warna, tuangkan air secukupnya, lalu ungkep hingga ayam empuk dan kuah menyusut.",
+      "Masukkan potongan tomat, irisan daun bawang, dan daun kemangi, bumbui garam serta gula secukupnya, aduk sebentar sekitar 1 menit lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-002",
+    "nama_resep": "Soto Ayam Lamongan",
+    "daerah": "Khas Jawa Timur",
+    "waktu_masak": "45 Menit",
+    "tag_rasa": "Gurih Rempah",
+    "bahan_utama": [
+      "ayam",
+      "telur",
+      "kol",
+      "tomat"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "kunyit",
+      "jahe",
+      "lengkuas",
+      "serai",
+      "daun jeruk",
+      "daun salam",
+      "kemiri",
+      "ketumbar",
+      "lada"
+    ],
+    "bahan_pelengkap": [
+      "soun",
+      "tauge",
+      "daun bawang",
+      "seledri",
+      "bawang goreng",
+      "jeruk nipis",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Rebus potongan ayam bersama serai memar, lengkuas memar, daun salam, dan daun jeruk hingga kaldu keluar dan ayam matang; rebus telur di panci terpisah hingga matang lalu kupas.",
+      "Haluskan bawang merah, bawang putih, kunyit, jahe, kemiri, ketumbar, dan lada hingga lembut.",
+      "Tumis bumbu halus dengan minyak goreng hingga harum dan matang tanak, lalu masukkan ke dalam panci kuah kaldu ayam.",
+      "Angkat ayam dan suwir dagingnya, seduh soun dan tauge sebentar hingga lunak, iris tipis kol, daun bawang, seledri, serta belah tomat.",
+      "Tata soun, tauge, kol, suwiran ayam, tomat, dan belahan telur rebus di mangkuk, siram kuah soto panas, lalu taburi daun bawang, seledri, bawang goreng, dan perasan jeruk nipis."
+    ]
+  },
+  {
+    "id": "RCP-003",
+    "nama_resep": "Opor Ayam Bumbu Kuning",
+    "daerah": "Khas Jawa Tengah",
+    "waktu_masak": "45 Menit",
+    "tag_rasa": "Gurih Santan",
+    "bahan_utama": [
+      "ayam",
+      "telur"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "kunyit",
+      "lengkuas",
+      "jahe",
+      "serai",
+      "daun jeruk",
+      "daun salam",
+      "kemiri",
+      "ketumbar",
+      "lada"
+    ],
+    "bahan_pelengkap": [
+      "santan",
+      "bawang goreng",
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Bersihkan dan potong daging ayam sesuai selera, rebus telur hingga matang lalu kupas kulitnya, serta memarkan serai dan lengkuas.",
+      "Haluskan bawang merah, bawang putih, kunyit, jahe, kemiri, ketumbar, dan lada hingga rata.",
+      "Tumis bumbu halus bersama serai, lengkuas, daun salam, dan daun jeruk dengan minyak goreng hingga harum dan matang.",
+      "Masukkan potongan ayam, aduk hingga berubah warna, lalu tuang santan dan masukkan telur rebus.",
+      "Masak dengan api kecil sambil terus diaduk perlahan agar santan tidak pecah hingga ayam empuk dan kuah mengental, koreksi rasa dengan garam serta gula, lalu taburi bawang goreng."
+    ]
+  },
+  {
+    "id": "RCP-004",
+    "nama_resep": "Gulai Ayam Kacang Panjang",
+    "daerah": "Khas Sumatera",
+    "waktu_masak": "40 Menit",
+    "tag_rasa": "Gurih Pedas",
+    "bahan_utama": [
+      "ayam",
+      "kacang panjang",
+      "kentang"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "kunyit",
+      "jahe",
+      "lengkuas",
+      "serai",
+      "daun jeruk",
+      "daun salam",
+      "kemiri",
+      "ketumbar"
+    ],
+    "bahan_pelengkap": [
+      "santan",
+      "asam kandis",
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Potong ayam, kupas dan potong kentang, potong kacang panjang sesuai selera, serta memarkan serai dan lengkuas.",
+      "Haluskan bawang merah, bawang putih, cabai, kunyit, jahe, kemiri, dan ketumbar, lalu tumis bersama serai, lengkuas, daun salam, dan daun jeruk hingga harum.",
+      "Masukkan potongan ayam dan aduk hingga berubah warna, lalu tuangkan santan secara bertahap sambil diaduk agar tidak pecah.",
+      "Masukkan potongan kentang, kacang panjang, dan asam kandis, masak dengan api sedang hingga empuk dan kuah mengental berminyak.",
+      "Koreksi rasa dengan garam dan sedikit gula, angkat, lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-005",
+    "nama_resep": "Ayam Goreng Lengkuas",
+    "daerah": "Khas Sumatera Barat",
+    "waktu_masak": "40 Menit",
+    "tag_rasa": "Gurih Rempah",
+    "bahan_utama": [
+      "ayam"
+    ],
+    "bumbu": [
+      "lengkuas",
+      "bawang merah",
+      "bawang putih",
+      "kunyit",
+      "jahe",
+      "kemiri",
+      "ketumbar",
+      "serai",
+      "daun salam",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "air kelapa",
+      "garam",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Parut atau haluskan kasar lengkuas muda, lalu haluskan bawang merah, bawang putih, kunyit, jahe, kemiri, dan ketumbar.",
+      "Campurkan potongan ayam dan lengkuas parut ke dalam wajan bersama bumbu halus, serai memar, daun salam, daun jeruk, garam, dan air kelapa.",
+      "Ungkep dengan api sedang hingga ayam empuk dan cairan menyusut hampir habis.",
+      "Pisahkan potongan ayam dari remahan lengkuas, lalu goreng ayam hingga kuning keemasan dan goreng remahan lengkuas hingga kering renyah.",
+      "Tiriskan ayam goreng dan taburi serundeng lengkuas di atasnya sebelum disajikan."
+    ]
+  },
+  {
+    "id": "RCP-006",
+    "nama_resep": "Sayur Lodeh Nusantara",
+    "daerah": "Khas Jawa",
+    "waktu_masak": "30 Menit",
+    "tag_rasa": "Gurih Santan",
+    "bahan_utama": [
+      "terong",
+      "kacang panjang",
+      "jagung",
+      "tahu",
+      "tempe"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "lengkuas",
+      "daun salam",
+      "kemiri",
+      "ketumbar"
+    ],
+    "bahan_pelengkap": [
+      "santan",
+      "terasi",
+      "garam",
+      "gula merah",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong terong, kacang panjang, jagung manis, tahu, dan tempe sesuai selera, lalu memarkan lengkuas.",
+      "Haluskan bawang merah, bawang putih, cabai, kemiri, ketumbar, dan sedikit terasi bakar.",
+      "Didihkan santan encer bersama bumbu halus, lengkuas, dan daun salam sambil terus diaduk perlahan.",
+      "Masukkan potongan jagung terlebih dahulu hingga mulai empuk, lalu masukkan terong, kacang panjang, tahu, dan tempe.",
+      "Tuang santan kental, bumbui garam dan gula merah, masak hingga seluruh sayuran matang empuk lalu sajikan."
+    ]
+  },
+  {
+    "id": "RCP-007",
+    "nama_resep": "Terong Balado Padang",
+    "daerah": "Khas Sumatera Barat",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Pedas Level 4/5",
+    "bahan_utama": [
+      "terong"
+    ],
+    "bumbu": [
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "tomat",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "air jeruk nipis",
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Belah terong ungu memanjang lalu potong sesuai selera, cuci bersih, dan tiriskan.",
+      "Goreng terong dalam minyak panas hingga layu dan matang merata, lalu angkat dan tiriskan.",
+      "Ulek atau giling kasar cabai merah, bawang merah, bawang putih, dan tomat.",
+      "Tumis bumbu balado bersama daun jeruk dengan minyak secukupnya hingga matang tanak, harum, dan berminyak.",
+      "Beri garam, sedikit gula, dan perasan jeruk nipis, lalu aduk terong goreng dengan sambal balado hingga rata sebelum disajikan."
+    ]
+  },
+  {
+    "id": "RCP-008",
+    "nama_resep": "Ikan Bakar Bumbu Kuning",
+    "daerah": "Khas Sulawesi",
+    "waktu_masak": "35 Menit",
+    "tag_rasa": "Gurih Aromatik",
+    "bahan_utama": [
+      "ikan"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "kunyit",
+      "jahe",
+      "serai",
+      "daun jeruk",
+      "kemiri",
+      "ketumbar"
+    ],
+    "bahan_pelengkap": [
+      "air jeruk nipis",
+      "kecap manis",
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Bersihkan ikan, kerat bagian badannya agar bumbu meresap, lalu lumuri air jeruk nipis dan garam.",
+      "Haluskan bawang merah, bawang putih, kunyit, jahe, kemiri, dan ketumbar, lalu tumis sebentar bersama serai memar dan daun jeruk hingga harum.",
+      "Campurkan bumbu matang dengan sedikit minyak goreng dan kecap manis, lalu lumurkan merata ke ikan dan diamkan 20 menit.",
+      "Bakar ikan di atas bara atau wajan pemanggang dengan api sedang sambil sesekali dioles sisa bumbu.",
+      "Masak hingga ikan matang merata dan permukaannya kecokelatan harum, lalu angkat dan sajikan."
+    ]
+  },
+  {
+    "id": "RCP-009",
+    "nama_resep": "Ikan Pesmol Bumbu Kuning",
+    "daerah": "Khas Sunda",
+    "waktu_masak": "35 Menit",
+    "tag_rasa": "Asam Segar",
+    "bahan_utama": [
+      "ikan",
+      "wortel",
+      "tomat"
+    ],
+    "bumbu": [
+      "kunyit",
+      "jahe",
+      "kemiri",
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "serai",
+      "daun salam",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "daun bawang",
+      "cuka masak",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Bersihkan ikan, lumuri garam dan jeruk nipis, lalu goreng hingga matang garing dan sisihkan.",
+      "Potong wortel korek api, belah tomat, iris daun bawang, memarkan serai, serta haluskan kunyit, jahe, kemiri, bawang merah, dan bawang putih.",
+      "Tumis bumbu halus bersama serai, daun salam, dan daun jeruk hingga harum dan matang.",
+      "Tuangkan sedikit air, masukkan wortel dan cabai rawit utuh, lalu masak hingga wortel mulai empuk.",
+      "Masukkan tomat, daun bawang, garam, gula, sedikit cuka, dan ikan goreng, aduk perlahan hingga bumbu meresap lalu sajikan."
+    ]
+  },
+  {
+    "id": "RCP-010",
+    "nama_resep": "Sambal Goreng Tempe Kering",
+    "daerah": "Khas Jawa Tengah",
+    "waktu_masak": "25 Menit",
+    "tag_rasa": "Pedas Manis",
+    "bahan_utama": [
+      "tempe",
+      "kentang"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "lengkuas",
+      "daun salam",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "gula merah",
+      "air asam jawa",
+      "garam",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Iris tipis tempe dan kentang berbentuk korek api, lalu goreng hingga kering renyah dan tiriskan.",
+      "Iris tipis bawang merah, bawang putih, dan cabai, serta memarkan lengkuas.",
+      "Tumis bawang merah, bawang putih, cabai, lengkuas, daun salam, dan daun jeruk hingga harum dan matang.",
+      "Masukkan gula merah sisir, garam, dan air asam jawa, lalu aduk dengan api kecil hingga bumbu mengental dan berkaramel.",
+      "Matikan api sejenak, masukkan tempe dan kentang goreng, lalu aduk cepat hingga terbalut rata dan tetap renyah."
+    ]
+  },
+  {
+    "id": "RCP-011",
+    "nama_resep": "Tumis Kacang Panjang Tempe",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Gurih Ringan",
+    "bahan_utama": [
+      "kacang panjang",
+      "tempe"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "lengkuas",
+      "daun salam",
+      "tomat"
+    ],
+    "bahan_pelengkap": [
+      "kecap manis",
+      "saus tiram",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong tempe korek api lalu goreng setengah matang; potong kacang panjang serong, belah tomat, serta iris bawang merah, bawang putih, dan cabai.",
+      "Tumis irisan bawang merah, bawang putih, cabai, lengkuas memar, dan daun salam dengan minyak goreng hingga harum.",
+      "Masukkan kacang panjang dan sedikit air, masak hingga mulai lunak.",
+      "Masukkan potongan tempe dan tomat, lalu bumbui kecap manis, saus tiram, garam, dan gula secukupnya.",
+      "Aduk rata hingga bumbu meresap dan kuah menyusut, lalu angkat dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-012",
+    "nama_resep": "Perkedel Kentang Ayam",
+    "daerah": "Nusantara",
+    "waktu_masak": "30 Menit",
+    "tag_rasa": "Gurih Renyah",
+    "bahan_utama": [
+      "kentang",
+      "telur",
+      "ayam"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "lada"
+    ],
+    "bahan_pelengkap": [
+      "seledri",
+      "daun bawang",
+      "garam",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Kupas dan potong kentang lalu goreng hingga empuk dan tiriskan; tumis daging ayam cincang hingga matang dan tiriskan.",
+      "Haluskan kentang selagi hangat, lalu campurkan dengan ayam cincang, bawang putih halus, bawang merah goreng, irisan seledri, daun bawang, lada, garam, dan kuning telur.",
+      "Bentuk adonan menjadi bulat pipih sesuai selera hingga adonan habis.",
+      "Kocok lepas putih telur, celupkan perkedel ke dalamnya, lalu goreng di minyak panas dengan api sedang hingga kuning keemasan.",
+      "Angkat, tiriskan minyaknya, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-013",
+    "nama_resep": "Capcay Goreng Sayuran",
+    "daerah": "Peranakan Nusantara",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Gurih Segar",
+    "bahan_utama": [
+      "wortel",
+      "kol",
+      "jagung",
+      "ayam",
+      "telur"
+    ],
+    "bumbu": [
+      "bawang putih",
+      "bawang merah",
+      "jahe",
+      "lada",
+      "tomat"
+    ],
+    "bahan_pelengkap": [
+      "saus tiram",
+      "kecap asin",
+      "tepung maizena",
+      "daun bawang",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong wortel serong, rajang kol, pipil jagung muda, potong kecil ayam, belah tomat, serta geprek bawang putih dan iris jahe.",
+      "Tumis bawang putih, bawang merah, dan jahe hingga harum, masukkan ayam hingga berubah warna, lalu sisihkan dan buat telur orak-arik.",
+      "Masukkan wortel dan jagung bersama sedikit air, masak hingga mulai empuk.",
+      "Tambahkan kol, tomat, daun bawang, saus tiram, kecap asin, lada, garam, dan gula.",
+      "Tuangkan sedikit larutan tepung maizena, aduk cepat hingga kuah mengental mengilap dan sayuran matang renyah, lalu sajikan."
+    ]
+  },
+  {
+    "id": "RCP-014",
+    "nama_resep": "Tahu Tempe Bacem",
+    "daerah": "Khas Yogyakarta",
+    "waktu_masak": "40 Menit",
+    "tag_rasa": "Manis Gurih",
+    "bahan_utama": [
+      "tahu",
+      "tempe"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "lengkuas",
+      "daun salam",
+      "ketumbar",
+      "kemiri"
+    ],
+    "bahan_pelengkap": [
+      "gula merah",
+      "kecap manis",
+      "air kelapa",
+      "air asam jawa",
+      "garam",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Potong tahu dan tempe sesuai selera, lalu memarkan lengkuas.",
+      "Haluskan bawang merah, bawang putih, ketumbar, dan kemiri hingga rata.",
+      "Susun tahu dan tempe di wajan, tuang air kelapa bersama bumbu halus, lengkuas, daun salam, gula merah sisir, kecap manis, air asam jawa, dan garam.",
+      "Ungkep dengan api sedang hingga air menyusut habis dan bumbu meresap sempurna.",
+      "Goreng sebentar dalam minyak panas sebelum disajikan agar permukaannya kecokelatan harum."
+    ]
+  },
+  {
+    "id": "RCP-015",
+    "nama_resep": "Urap Sayur Bumbu Kencur",
+    "daerah": "Khas Jawa",
+    "waktu_masak": "25 Menit",
+    "tag_rasa": "Segar Aromatik",
+    "bahan_utama": [
+      "kacang panjang",
+      "kol",
+      "wortel"
+    ],
+    "bumbu": [
+      "kencur",
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "kelapa parut",
+      "tauge",
+      "gula merah",
+      "terasi",
+      "garam"
+    ],
+    "langkah_memasak": [
+      "Potong kacang panjang dan wortel, rajang kol, serta siangi tauge.",
+      "Rebus kacang panjang, wortel, kol, dan tauge secara bergantian di air mendidih agar tetap renyah, lalu angkat dan tiriskan.",
+      "Haluskan kencur, bawang merah, bawang putih, cabai, daun jeruk, terasi bakar, gula merah, dan garam.",
+      "Campurkan bumbu halus dengan kelapa parut setengah tua hingga rata, lalu kukus selama 15 menit agar matang dan tidak cepat basi.",
+      "Aduk sayuran rebus bersama bumbu kelapa kukus sesaat sebelum disajikan."
+    ]
+  },
+  {
+    "id": "RCP-016",
+    "nama_resep": "Seblak Kencur Telur & Kol",
+    "daerah": "Khas Bandung",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Pedas Kencur",
+    "bahan_utama": [
+      "telur",
+      "kol"
+    ],
+    "bumbu": [
+      "kencur",
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "kerupuk aci mentah",
+      "daun bawang",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Rendam kerupuk aci mentah dalam air suhu ruang selama sekitar 20 menit hingga lentur, lalu tiriskan.",
+      "Haluskan kencur, cabai, bawang merah, dan bawang putih, lalu tumis bersama irisan daun jeruk hingga harum dan matang.",
+      "Sisihkan bumbu ke pinggir wajan, masukkan telur, dan orak-arik hingga berbutir.",
+      "Tuangkan air secukupnya, masukkan kerupuk rendam, garam, dan gula, lalu masak hingga kerupuk kenyal.",
+      "Masukkan irisan kol dan daun bawang, masak sebentar hingga layu lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-017",
+    "nama_resep": "Sayur Asem Jakarta",
+    "daerah": "Khas Betawi",
+    "waktu_masak": "25 Menit",
+    "tag_rasa": "Asam Segar",
+    "bahan_utama": [
+      "jagung",
+      "kacang panjang",
+      "kol"
+    ],
+    "bumbu": [
+      "lengkuas",
+      "daun salam",
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "kemiri"
+    ],
+    "bahan_pelengkap": [
+      "asam jawa",
+      "kacang tanah",
+      "labu siam",
+      "terasi",
+      "gula merah",
+      "garam",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong jagung, kacang panjang, labu siam, dan kol; haluskan bawang merah, bawang putih, cabai, kemiri, dan terasi.",
+      "Didihkan air bersama kacang tanah, bumbu halus, lengkuas memar, dan daun salam hingga harum.",
+      "Masukkan potongan jagung dan labu siam terlebih dahulu hingga mulai empuk.",
+      "Masukkan kacang panjang, kol, air asam jawa, gula merah, dan garam secukupnya.",
+      "Masak hingga seluruh sayuran matang segar, koreksi rasa asam manis gurihnya, lalu sajikan."
+    ]
+  },
+  {
+    "id": "RCP-018",
+    "nama_resep": "Bakwan Jagung Daun Jeruk",
+    "daerah": "Khas Manado",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Gurih Renyah",
+    "bahan_utama": [
+      "jagung",
+      "telur"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "ketumbar",
+      "lada",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "tepung terigu",
+      "tepung beras",
+      "daun bawang",
+      "garam",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Pipil jagung manis lalu ulek kasar sebagian agar tekstur butirannya tetap terasa, dan iris halus daun jeruk serta daun bawang.",
+      "Haluskan bawang merah, bawang putih, ketumbar, dan lada.",
+      "Campurkan jagung, telur, bumbu halus, tepung terigu, tepung beras, daun jeruk, daun bawang, garam, dan sedikit air hingga adonan menyatu.",
+      "Panaskan minyak goreng cukup banyak dengan api sedang, lalu sendokkan adonan pipih ke dalam wajan.",
+      "Goreng hingga kuning keemasan dan renyah di kedua sisi, tiriskan lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-019",
+    "nama_resep": "Pepes Tahu Bumbu Kemiri",
+    "daerah": "Khas Jawa Barat",
+    "waktu_masak": "30 Menit",
+    "tag_rasa": "Gurih Aromatik",
+    "bahan_utama": [
+      "tahu",
+      "telur",
+      "tomat"
+    ],
+    "bumbu": [
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "kemiri",
+      "serai",
+      "daun salam",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "daun kemangi",
+      "daun pisang",
+      "garam",
+      "gula pasir"
+    ],
+    "langkah_memasak": [
+      "Haluskan tahu putih hingga lembut, lalu haluskan cabai, bawang merah, bawang putih, dan kemiri.",
+      "Campurkan tahu halus dengan telur kocok, potongan tomat, bumbu halus, daun kemangi, garam, dan sedikit gula hingga rata.",
+      "Ambil selembar daun pisang, letakkan daun salam, serai memar, dan daun jeruk, lalu tuang adonan tahu dan bungkus rapi.",
+      "Kukus pepes tahu selama 25 hingga 30 menit hingga matang padat dan harum.",
+      "Angkat dan sajikan hangat atau panggang sebentar di atas teflon agar lebih harum."
+    ]
+  },
+  {
+    "id": "RCP-020",
+    "nama_resep": "Pecak Terong Bakar Kencur",
+    "daerah": "Khas Betawi / Sunda",
+    "waktu_masak": "25 Menit",
+    "tag_rasa": "Pedas Segar",
+    "bahan_utama": [
+      "terong",
+      "tomat"
+    ],
+    "bumbu": [
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "kencur",
+      "jahe"
+    ],
+    "bahan_pelengkap": [
+      "terasi",
+      "air jeruk limau",
+      "garam",
+      "gula merah",
+      "air matang"
+    ],
+    "langkah_memasak": [
+      "Bakar atau panggang terong di atas api kompor hingga empuk dan kulitnya menghitam, lalu kupas kulitnya.",
+      "Bakar sebentar bawang merah, bawang putih, cabai, dan terasi agar aromanya keluar.",
+      "Ulek kasar cabai, bawang merah, bawang putih, kencur, jahe, terasi, garam, dan gula merah.",
+      "Masukkan potongan tomat dan penyet kasar di cobek, lalu siram sedikit air matang panas dan perasan jeruk limau.",
+      "Letakkan terong bakar di atas sambal pecak, penyet perlahan agar kuah meresap, lalu sajikan."
+    ]
+  },
+  {
+    "id": "RCP-021",
+    "nama_resep": "Garang Asem Ayam Santan",
+    "daerah": "Khas Jawa Tengah",
+    "waktu_masak": "40 Menit",
+    "tag_rasa": "Asam Gurih",
+    "bahan_utama": [
+      "ayam",
+      "tomat"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "lengkuas",
+      "serai",
+      "daun salam",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "santan",
+      "belimbing wuluh",
+      "daun pisang",
+      "garam",
+      "gula pasir"
+    ],
+    "langkah_memasak": [
+      "Potong ayam sesuai selera, cuci bersih, lalu iris bawang merah, bawang putih, cabai, tomat, dan belimbing wuluh.",
+      "Memarkan lengkuas dan serai, lalu siapkan daun salam dan daun jeruk.",
+      "Campurkan santan dengan garam dan gula secukupnya, lalu tata potongan ayam bersama irisan bumbu, tomat, dan belimbing wuluh di atas daun pisang.",
+      "Tuangkan larutan santan ke dalam bungkusan daun pisang lalu semat rapat bagian atasnya.",
+      "Kukus selama sekitar 30 hingga 35 menit hingga ayam empuk dan kuah beraroma segar, lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-022",
+    "nama_resep": "Ayam Rica-Rica Kemangi",
+    "daerah": "Khas Manado, Sulut",
+    "waktu_masak": "35 Menit",
+    "tag_rasa": "Pedas Aromatik",
+    "bahan_utama": [
+      "ayam",
+      "tomat"
+    ],
+    "bumbu": [
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "jahe",
+      "kunyit",
+      "serai",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "daun kemangi",
+      "daun pandan",
+      "air jeruk nipis",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong ayam, cuci bersih, lumuri air jeruk nipis dan garam, lalu goreng setengah matang atau masak hingga berubah warna.",
+      "Haluskan kasar cabai, bawang merah, bawang putih, jahe, dan kunyit, lalu memarkan serai dan sobek daun jeruk serta daun pandan.",
+      "Tumis bumbu halus bersama serai, daun jeruk, dan daun pandan dengan minyak goreng hingga harum dan matang.",
+      "Masukkan potongan ayam dan sedikit air, masak dengan api sedang hingga ayam empuk dan bumbu meresap.",
+      "Masukkan potongan tomat dan daun kemangi, bumbui garam serta gula, aduk sebentar hingga layu lalu sajikan."
+    ]
+  },
+  {
+    "id": "RCP-023",
+    "nama_resep": "Semur Ayam Kentang",
+    "daerah": "Khas Betawi / Nusantara",
+    "waktu_masak": "45 Menit",
+    "tag_rasa": "Manis Gurih",
+    "bahan_utama": [
+      "ayam",
+      "kentang",
+      "tomat"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "kemiri",
+      "ketumbar",
+      "lada",
+      "jahe",
+      "daun salam"
+    ],
+    "bahan_pelengkap": [
+      "kecap manis",
+      "pala bubuk",
+      "cengkeh",
+      "kayu manis",
+      "bawang goreng",
+      "garam",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong ayam, kupas dan potong kentang lalu goreng sebentar agar kokoh, belah tomat, serta haluskan bawang merah, bawang putih, kemiri, ketumbar, lada, dan jahe.",
+      "Tumis bumbu halus bersama daun salam, cengkeh, kayu manis, dan pala bubuk hingga harum.",
+      "Masukkan potongan ayam, aduk hingga berubah warna, lalu tambahkan kecap manis dan air secukupnya.",
+      "Masukkan kentang goreng, masak dengan api kecil hingga ayam dan kentang empuk serta kuah mengental.",
+      "Masukkan potongan tomat sebentar sebelum diangkat, koreksi rasa, lalu sajikan dengan taburan bawang goreng."
+    ]
+  },
+  {
+    "id": "RCP-024",
+    "nama_resep": "Ayam Goreng Ketumbar",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "35 Menit",
+    "tag_rasa": "Gurih Rempah",
+    "bahan_utama": [
+      "ayam"
+    ],
+    "bumbu": [
+      "ketumbar",
+      "bawang putih",
+      "bawang merah",
+      "kunyit",
+      "jahe",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "tepung maizena",
+      "air jeruk nipis",
+      "garam",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Cuci bersih potongan ayam, lumuri air jeruk nipis selama 10 menit lalu bilas.",
+      "Sangrai ketumbar sebentar lalu ulek kasar bersama bawang putih, bawang merah, kunyit, dan jahe.",
+      "Campurkan ayam dengan bumbu ulek, irisan halus daun jeruk, garam, dan sedikit tepung maizena, lalu marinasi minimal 20 menit.",
+      "Panaskan minyak goreng cukup banyak dengan api sedang, lalu goreng ayam hingga matang merata dan bagian luarnya renyah kecokelatan.",
+      "Angkat, tiriskan minyaknya, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-025",
+    "nama_resep": "Pepes Ayam Bumbu Kuning",
+    "daerah": "Khas Sunda / Jawa Barat",
+    "waktu_masak": "45 Menit",
+    "tag_rasa": "Gurih Aromatik",
+    "bahan_utama": [
+      "ayam",
+      "tomat"
+    ],
+    "bumbu": [
+      "kunyit",
+      "jahe",
+      "kemiri",
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "serai",
+      "daun salam",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "daun kemangi",
+      "daun pisang",
+      "garam",
+      "gula pasir"
+    ],
+    "langkah_memasak": [
+      "Haluskan kunyit, jahe, kemiri, bawang merah, bawang putih, dan cabai hingga rata.",
+      "Aduk potongan ayam bersama bumbu halus, potongan tomat, daun kemangi, garam, dan gula secukupnya.",
+      "Tata ayam berbumbu di atas daun pisang bersama serai memar, daun salam, dan daun jeruk, lalu bungkus rapat.",
+      "Kukus selama 30 hingga 35 menit hingga daging ayam empuk dan rempah meresap.",
+      "Panggang bungkusan pepes sebentar di atas wajan panggangan hingga daun pisang harum kecokelatan sebelum disajikan."
+    ]
+  },
+  {
+    "id": "RCP-026",
+    "nama_resep": "Gulai Ikan Bumbu Kuning",
+    "daerah": "Khas Sumatera",
+    "waktu_masak": "35 Menit",
+    "tag_rasa": "Gurih Pedas",
+    "bahan_utama": [
+      "ikan",
+      "kacang panjang"
+    ],
+    "bumbu": [
+      "kunyit",
+      "jahe",
+      "lengkuas",
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "kemiri",
+      "ketumbar",
+      "serai",
+      "daun jeruk",
+      "daun salam"
+    ],
+    "bahan_pelengkap": [
+      "santan",
+      "asam kandis",
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Bersihkan dan potong ikan, lumuri air jeruk nipis dan garam, serta potong kacang panjang.",
+      "Haluskan kunyit, jahe, bawang merah, bawang putih, cabai, kemiri, dan ketumbar, lalu tumis bersama lengkuas memar, serai memar, daun jeruk, dan daun salam hingga harum.",
+      "Tuangkan santan dan didihkan dengan api sedang sambil terus diaduk perlahan agar santan tidak pecah.",
+      "Masukkan potongan ikan, kacang panjang, dan asam kandis, lalu masak perlahan hingga ikan matang tanpa banyak diaduk.",
+      "Koreksi rasa dengan garam dan sedikit gula, angkat, lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-027",
+    "nama_resep": "Ikan Balado Pedas",
+    "daerah": "Khas Sumatera Barat",
+    "waktu_masak": "25 Menit",
+    "tag_rasa": "Pedas Level 4/5",
+    "bahan_utama": [
+      "ikan",
+      "tomat"
+    ],
+    "bumbu": [
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "air jeruk nipis",
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Lumuri potongan ikan dengan air jeruk nipis dan garam, lalu goreng dalam minyak panas hingga matang kering dan tiriskan.",
+      "Ulek atau giling kasar cabai merah, bawang merah, bawang putih, dan tomat.",
+      "Tumis bumbu balado bersama daun jeruk dengan minyak secukupnya hingga matang tanak dan berminyak.",
+      "Bumbui garam, sedikit gula, dan perasan jeruk nipis, lalu masukkan ikan goreng dan aduk perlahan agar ikan tidak hancur.",
+      "Pastikan seluruh permukaan ikan terbalut sambal, matikan api, lalu sajikan."
+    ]
+  },
+  {
+    "id": "RCP-028",
+    "nama_resep": "Ikan Kuah Asam Segar",
+    "daerah": "Khas Nusantara",
+    "waktu_masak": "30 Menit",
+    "tag_rasa": "Asam Segar",
+    "bahan_utama": [
+      "ikan",
+      "tomat",
+      "wortel"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "jahe",
+      "kunyit",
+      "serai",
+      "daun jeruk",
+      "cabai"
+    ],
+    "bahan_pelengkap": [
+      "air jeruk nipis",
+      "daun kemangi",
+      "garam",
+      "gula pasir",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Bersihkan dan potong ikan, potong wortel, belah tomat, memarkan serai, serta iris bawang merah, bawang putih, jahe, dan kunyit.",
+      "Didihkan air bersama serai, daun jeruk, dan irisan bawang, jahe, serta kunyit hingga beraroma segar.",
+      "Masukkan potongan wortel terlebih dahulu dan masak hingga mulai empuk.",
+      "Masukkan potongan ikan, garam, dan sedikit gula, lalu masak dengan api sedang hingga ikan matang.",
+      "Tambahkan potongan tomat, cabai rawit utuh, daun kemangi, dan perasan jeruk nipis sesaat sebelum diangkat, lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-029",
+    "nama_resep": "Pindang Ikan Bumbu Rempah",
+    "daerah": "Khas Sumatera Selatan",
+    "waktu_masak": "35 Menit",
+    "tag_rasa": "Asam Gurih",
+    "bahan_utama": [
+      "ikan",
+      "tomat"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "jahe",
+      "kunyit",
+      "lengkuas",
+      "serai",
+      "daun salam"
+    ],
+    "bahan_pelengkap": [
+      "nanas",
+      "air asam jawa",
+      "kecap manis",
+      "daun kemangi",
+      "garam",
+      "gula pasir",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Bersihkan dan potong ikan, iris bawang merah, bawang putih, cabai, dan tomat, potong kecil nanas, serta memarkan jahe, kunyit, lengkuas, dan serai.",
+      "Didihkan air bersama jahe, kunyit, lengkuas, serai, dan daun salam hingga kuah harum.",
+      "Masukkan irisan bawang, cabai, potongan nanas, air asam jawa, kecap manis, garam, dan gula.",
+      "Masukkan potongan ikan dan masak dengan api sedang hingga ikan matang sempurna tanpa diaduk berlebihan.",
+      "Masukkan potongan tomat dan daun kemangi di akhir selama sekitar 1 menit, lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-030",
+    "nama_resep": "Telur Balado Pedas Gurih",
+    "daerah": "Khas Sumatera Barat",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Pedas Level 4/5",
+    "bahan_utama": [
+      "telur",
+      "tomat"
+    ],
+    "bumbu": [
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Rebus telur hingga matang sempurna, kupas kulitnya, lalu goreng sebentar dalam minyak panas hingga berkulit kecokelatan.",
+      "Ulek atau giling kasar cabai, bawang merah, bawang putih, dan tomat.",
+      "Tumis bumbu balado bersama daun jeruk dengan api sedang hingga matang tanak, harum, dan berminyak.",
+      "Bumbui dengan garam dan sedikit gula, lalu masukkan telur goreng dan aduk perlahan.",
+      "Masak sebentar hingga sambal meresap ke permukaan telur, lalu angkat dan sajikan."
+    ]
+  },
+  {
+    "id": "RCP-031",
+    "nama_resep": "Telur Dadar Bumbu Rempah",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "15 Menit",
+    "tag_rasa": "Gurih Aromatik",
+    "bahan_utama": [
+      "telur",
+      "tomat",
+      "kol"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "lada",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "daun bawang",
+      "garam",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Iris halus bawang merah, bawang putih, cabai, tomat, kol, daun jeruk, dan daun bawang.",
+      "Kocok lepas telur di mangkuk bersama lada, garam, dan seluruh irisan bahan hingga tercampur rata.",
+      "Panaskan minyak goreng secukupnya di wajan datar dengan api sedang.",
+      "Tuangkan adonan telur, masak hingga bagian bawah kokoh kecokelatan, lalu balik perlahan untuk mematangkan sisi lainnya.",
+      "Angkat, potong sesuai selera, lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-032",
+    "nama_resep": "Semur Telur Kentang",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "30 Menit",
+    "tag_rasa": "Manis Gurih",
+    "bahan_utama": [
+      "telur",
+      "kentang"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "kemiri",
+      "ketumbar",
+      "lada",
+      "daun salam"
+    ],
+    "bahan_pelengkap": [
+      "kecap manis",
+      "pala bubuk",
+      "bawang goreng",
+      "garam",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Rebus telur hingga matang lalu kupas, dan kupas serta potong kentang (goreng sebentar bila ingin lebih kokoh).",
+      "Haluskan bawang merah, bawang putih, kemiri, ketumbar, dan lada.",
+      "Tumis bumbu halus bersama daun salam dan sedikit pala bubuk hingga harum dan matang.",
+      "Tambahkan air, kecap manis, garam, telur rebus, dan potongan kentang.",
+      "Masak dengan api kecil hingga kentang empuk dan kuah mengental, koreksi rasa lalu sajikan dengan taburan bawang goreng."
+    ]
+  },
+  {
+    "id": "RCP-033",
+    "nama_resep": "Orak-Arik Telur Wortel Kol",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "15 Menit",
+    "tag_rasa": "Gurih Ringan",
+    "bahan_utama": [
+      "telur",
+      "wortel",
+      "kol"
+    ],
+    "bumbu": [
+      "bawang putih",
+      "bawang merah",
+      "lada",
+      "cabai"
+    ],
+    "bahan_pelengkap": [
+      "saus tiram",
+      "daun bawang",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong korek api wortel, rajang kol, iris bawang putih, bawang merah, cabai, dan daun bawang, lalu kocok lepas telur.",
+      "Tumis irisan bawang putih, bawang merah, dan cabai dengan minyak goreng hingga harum.",
+      "Tuang telur kocok ke wajan dan aduk cepat hingga menjadi orak-arik matang.",
+      "Masukkan wortel, kol, dan sedikit air, lalu bumbui saus tiram, lada, garam, dan gula.",
+      "Tumis cepat hingga sayuran matang renyah, masukkan daun bawang, lalu angkat dan sajikan."
+    ]
+  },
+  {
+    "id": "RCP-034",
+    "nama_resep": "Tahu Goreng Bumbu Kuning",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Gurih Rempah",
+    "bahan_utama": [
+      "tahu"
+    ],
+    "bumbu": [
+      "kunyit",
+      "bawang putih",
+      "ketumbar",
+      "kemiri"
+    ],
+    "bahan_pelengkap": [
+      "garam",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong tahu putih sesuai selera, bilas bersih, lalu tiriskan.",
+      "Haluskan kunyit, bawang putih, ketumbar, kemiri, dan garam, lalu larutkan dengan sedikit air.",
+      "Rendam potongan tahu ke dalam larutan bumbu kuning selama 15 hingga 20 menit agar bumbu meresap.",
+      "Panaskan minyak goreng cukup banyak dengan api sedang, lalu goreng tahu hingga bagian luar berkulit dan keemasan.",
+      "Angkat, tiriskan minyaknya, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-035",
+    "nama_resep": "Tahu Balado Pedas",
+    "daerah": "Khas Sumatera Barat",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Pedas Level 4/5",
+    "bahan_utama": [
+      "tahu",
+      "tomat"
+    ],
+    "bumbu": [
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Potong tahu berbentuk dadu atau segitiga, goreng hingga bagian luarnya kokoh dan keemasan, lalu tiriskan.",
+      "Ulek atau giling kasar cabai, bawang merah, bawang putih, dan tomat.",
+      "Tumis bumbu balado bersama daun jeruk dengan minyak secukupnya hingga harum, matang, dan berminyak.",
+      "Bumbui dengan garam dan sedikit gula, lalu masukkan tahu goreng dan aduk hingga terbalut sambal merata.",
+      "Angkat dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-036",
+    "nama_resep": "Tumis Tahu Kacang Panjang",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Gurih Ringan",
+    "bahan_utama": [
+      "tahu",
+      "kacang panjang",
+      "tomat"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "lengkuas",
+      "daun salam"
+    ],
+    "bahan_pelengkap": [
+      "saus tiram",
+      "kecap manis",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong dadu tahu lalu goreng setengah matang, potong kacang panjang, belah tomat, memarkan lengkuas, serta iris bawang merah, bawang putih, dan cabai.",
+      "Tumis irisan bawang merah, bawang putih, dan cabai bersama lengkuas dan daun salam hingga harum.",
+      "Masukkan kacang panjang dan sedikit air, masak hingga mulai empuk.",
+      "Masukkan tahu goreng, potongan tomat, saus tiram, kecap manis, garam, dan gula.",
+      "Aduk rata hingga bumbu meresap dan sayuran matang, lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-037",
+    "nama_resep": "Tahu Gejrot Bumbu Kencur",
+    "daerah": "Khas Cirebon, Jawa Barat",
+    "waktu_masak": "15 Menit",
+    "tag_rasa": "Asam Manis Pedas",
+    "bahan_utama": [
+      "tahu"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "kencur"
+    ],
+    "bahan_pelengkap": [
+      "tahu pong",
+      "gula merah",
+      "air asam jawa",
+      "kecap manis",
+      "garam",
+      "air matang"
+    ],
+    "langkah_memasak": [
+      "Goreng tahu pong atau tahu berkulit sebentar agar hangat dan garing, lalu potong kecil-kecil.",
+      "Rebus air bersama gula merah sisir, air asam jawa, sedikit kecap manis, dan garam hingga gula larut, lalu saring.",
+      "Ulek kasar bawang merah, bawang putih, cabai rawit, dan kencur di cobek.",
+      "Tuangkan kuah gula asam ke dalam cobek berisi bumbu ulek, lalu aduk rata.",
+      "Tata potongan tahu di piring saji, siram dengan kuah bumbu kencur, dan sajikan segera."
+    ]
+  },
+  {
+    "id": "RCP-038",
+    "nama_resep": "Tempe Mendoan Daun Jeruk",
+    "daerah": "Khas Banyumas, Jawa Tengah",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Gurih Aromatik",
+    "bahan_utama": [
+      "tempe"
+    ],
+    "bumbu": [
+      "bawang putih",
+      "kencur",
+      "ketumbar",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "tepung terigu",
+      "tepung beras",
+      "daun bawang",
+      "garam",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Iris tempe tipis melebar agar mudah menyerap bumbu dan tetap lembut di bagian tengah.",
+      "Haluskan bawang putih, kencur, dan ketumbar, lalu iris halus daun jeruk serta daun bawang.",
+      "Campurkan tepung terigu, sedikit tepung beras, bumbu halus, daun jeruk, daun bawang, garam, dan air hingga menjadi adonan encer.",
+      "Celupkan lembaran tempe ke dalam adonan lalu goreng di minyak panas dengan api sedang sebentar saja hingga setengah matang.",
+      "Angkat, tiriskan sejenak, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-039",
+    "nama_resep": "Tempe Balado Pedas",
+    "daerah": "Khas Sumatera Barat",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Pedas Level 4/5",
+    "bahan_utama": [
+      "tempe",
+      "tomat"
+    ],
+    "bumbu": [
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Potong tempe sesuai selera, goreng dalam minyak panas hingga matang kecokelatan, lalu tiriskan.",
+      "Giling atau ulek kasar cabai, bawang merah, bawang putih, dan tomat.",
+      "Tumis bumbu balado bersama daun jeruk hingga matang tanak, harum, dan berminyak.",
+      "Bumbui dengan garam dan sedikit gula, lalu masukkan tempe goreng dan aduk hingga terbalut sambal merata.",
+      "Angkat dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-040",
+    "nama_resep": "Orek Tempe Pedas Manis",
+    "daerah": "Khas Jawa",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Pedas Manis",
+    "bahan_utama": [
+      "tempe"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "lengkuas",
+      "daun salam"
+    ],
+    "bahan_pelengkap": [
+      "kecap manis",
+      "gula merah",
+      "air asam jawa",
+      "garam",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong tempe korek api atau dadu kecil, iris bawang merah, bawang putih, dan cabai, serta memarkan lengkuas.",
+      "Goreng potongan tempe hingga matang sesuai tingkat kekeringan yang diinginkan, lalu tiriskan.",
+      "Tumis irisan bawang merah, bawang putih, dan cabai bersama lengkuas dan daun salam hingga harum.",
+      "Tambahkan sedikit air, kecap manis, gula merah, air asam jawa, dan garam, lalu aduk hingga berbusa mengental.",
+      "Masukkan tempe goreng, aduk cepat hingga bumbu meresap dan terbalut rata, lalu sajikan."
+    ]
+  },
+  {
+    "id": "RCP-041",
+    "nama_resep": "Tumis Wortel Kacang Panjang",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "15 Menit",
+    "tag_rasa": "Gurih Ringan",
+    "bahan_utama": [
+      "wortel",
+      "kacang panjang"
+    ],
+    "bumbu": [
+      "bawang putih",
+      "bawang merah",
+      "cabai",
+      "lada"
+    ],
+    "bahan_pelengkap": [
+      "saus tiram",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong wortel dan kacang panjang dengan ukuran seragam, lalu iris bawang putih, bawang merah, dan cabai.",
+      "Panaskan minyak goreng dan tumis irisan bawang putih, bawang merah, serta cabai hingga harum.",
+      "Masukkan wortel dan kacang panjang bersama sedikit air, lalu aduk rata.",
+      "Tambahkan saus tiram, lada, garam, dan sedikit gula, lalu masak hingga sayuran matang namun tetap renyah.",
+      "Koreksi rasa, matikan api, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-042",
+    "nama_resep": "Sayur Sop Wortel Kentang Kol",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "25 Menit",
+    "tag_rasa": "Gurih Segar",
+    "bahan_utama": [
+      "wortel",
+      "kentang",
+      "kol",
+      "tomat"
+    ],
+    "bumbu": [
+      "bawang putih",
+      "bawang merah",
+      "lada"
+    ],
+    "bahan_pelengkap": [
+      "daun bawang",
+      "seledri",
+      "bawang goreng",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Kupas dan potong wortel serta kentang, rajang kol, belah tomat, serta iris bawang putih, bawang merah, daun bawang, dan seledri.",
+      "Tumis bawang putih dan bawang merah dengan sedikit minyak hingga harum, lalu masukkan ke dalam panci berisi air mendidih.",
+      "Masukkan potongan wortel dan kentang, bumbui garam, lada, dan sedikit gula, lalu masak hingga mulai empuk.",
+      "Masukkan rajangan kol dan masak sebentar hingga layu.",
+      "Masukkan potongan tomat, daun bawang, dan seledri sesaat sebelum diangkat, lalu sajikan dengan taburan bawang goreng."
+    ]
+  },
+  {
+    "id": "RCP-043",
+    "nama_resep": "Perkedel Jagung Manis",
+    "daerah": "Khas Manado / Nusantara",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Gurih Renyah",
+    "bahan_utama": [
+      "jagung",
+      "telur"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "ketumbar",
+      "lada",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "tepung terigu",
+      "tepung beras",
+      "daun bawang",
+      "garam",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Pipil jagung manis, iris halus daun jeruk dan daun bawang, lalu haluskan bawang merah, bawang putih, ketumbar, dan lada.",
+      "Campurkan jagung pipil dengan telur kocok, bumbu halus, tepung terigu, sedikit tepung beras, daun jeruk, daun bawang, dan garam.",
+      "Tambahkan sedikit air bila perlu dan aduk hingga seluruh bahan tercampur rata.",
+      "Goreng adonan sesendok demi sesendok di minyak panas dengan api sedang hingga matang kuning keemasan.",
+      "Angkat, tiriskan minyaknya, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-044",
+    "nama_resep": "Tumis Jagung Kacang Panjang",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Gurih Manis",
+    "bahan_utama": [
+      "jagung",
+      "kacang panjang",
+      "tomat"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "daun salam"
+    ],
+    "bahan_pelengkap": [
+      "saus tiram",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Pipil jagung manis, potong kacang panjang, belah tomat, serta iris bawang merah, bawang putih, dan cabai.",
+      "Tumis irisan bawang merah, bawang putih, dan cabai bersama daun salam dengan minyak goreng hingga harum.",
+      "Masukkan jagung pipil dan kacang panjang beserta sedikit air, lalu masak hingga empuk.",
+      "Masukkan potongan tomat, saus tiram, garam, dan sedikit gula, lalu aduk rata.",
+      "Masak sebentar hingga bumbu meresap, matikan api, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-045",
+    "nama_resep": "Tumis Terong Pedas Manis",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Pedas Manis",
+    "bahan_utama": [
+      "terong",
+      "tomat"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "daun salam"
+    ],
+    "bahan_pelengkap": [
+      "kecap manis",
+      "saus tiram",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong terong sesuai selera, belah tomat, serta iris bawang merah, bawang putih, dan cabai.",
+      "Goreng potongan terong sebentar dalam minyak panas hingga layu, lalu tiriskan.",
+      "Tumis irisan bawang merah, bawang putih, dan cabai bersama daun salam hingga harum.",
+      "Tambahkan sedikit air, kecap manis, saus tiram, garam, gula, dan potongan tomat.",
+      "Masukkan terong goreng, aduk perlahan hingga bumbu meresap dan mengental, lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-046",
+    "nama_resep": "Terong Santan Bumbu Kuning",
+    "daerah": "Khas Jawa",
+    "waktu_masak": "25 Menit",
+    "tag_rasa": "Gurih Santan",
+    "bahan_utama": [
+      "terong",
+      "tahu"
+    ],
+    "bumbu": [
+      "kunyit",
+      "kemiri",
+      "ketumbar",
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "lengkuas",
+      "daun salam"
+    ],
+    "bahan_pelengkap": [
+      "santan",
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Potong terong dan tahu sesuai selera, memarkan lengkuas, lalu haluskan kunyit, kemiri, ketumbar, bawang merah, bawang putih, dan cabai.",
+      "Tumis bumbu halus bersama lengkuas dan daun salam dengan minyak goreng hingga harum dan matang.",
+      "Tuangkan santan dan masak dengan api sedang sambil terus diaduk perlahan agar santan tidak pecah.",
+      "Masukkan potongan tahu dan terong, bumbui garam serta sedikit gula, lalu masak hingga terong lunak.",
+      "Koreksi rasa gurihnya, matikan api, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-047",
+    "nama_resep": "Tumis Kol & Telur Bumbu Bawang",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "15 Menit",
+    "tag_rasa": "Gurih Ringan",
+    "bahan_utama": [
+      "kol",
+      "telur"
+    ],
+    "bumbu": [
+      "bawang putih",
+      "bawang merah",
+      "cabai",
+      "lada"
+    ],
+    "bahan_pelengkap": [
+      "kecap asin",
+      "saus tiram",
+      "garam",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Rajang kol dan cuci bersih, iris bawang putih, bawang merah, dan cabai, serta kocok lepas telur.",
+      "Tumis irisan bawang putih, bawang merah, dan cabai dengan minyak goreng hingga harum.",
+      "Masukkan telur kocok ke wajan dan orak-arik hingga matang.",
+      "Masukkan kol, bumbui saus tiram, kecap asin, lada, dan garam, lalu aduk cepat di api besar hingga kol layu renyah.",
+      "Koreksi rasa, matikan api, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-048",
+    "nama_resep": "Sambal Goreng Kentang Wortel",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "30 Menit",
+    "tag_rasa": "Pedas Gurih",
+    "bahan_utama": [
+      "kentang",
+      "wortel"
+    ],
+    "bumbu": [
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "kemiri",
+      "lengkuas",
+      "daun salam",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "santan kental",
+      "garam",
+      "gula merah",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Kupas dan potong dadu kecil kentang serta wortel, memarkan lengkuas, lalu haluskan cabai, bawang merah, bawang putih, dan kemiri.",
+      "Goreng potongan kentang dalam minyak panas hingga matang berkulit, lalu tiriskan.",
+      "Tumis bumbu halus bersama lengkuas, daun salam, dan daun jeruk hingga matang tanak dan harum.",
+      "Masukkan potongan wortel, sedikit santan kental atau air, garam, dan gula merah, lalu masak hingga wortel empuk.",
+      "Masukkan kentang goreng, aduk rata hingga bumbu meresap dan mengental, lalu angkat dan sajikan."
+    ]
+  },
+  {
+    "id": "RCP-049",
+    "nama_resep": "Kentang Balado Pedas",
+    "daerah": "Khas Sumatera Barat",
+    "waktu_masak": "25 Menit",
+    "tag_rasa": "Pedas Level 4/5",
+    "bahan_utama": [
+      "kentang",
+      "tomat"
+    ],
+    "bumbu": [
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "air jeruk nipis",
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Kupas dan potong kentang sesuai selera, goreng dalam minyak panas hingga matang keemasan, lalu tiriskan.",
+      "Giling atau ulek kasar cabai, bawang merah, bawang putih, dan tomat.",
+      "Tumis bumbu balado bersama daun jeruk dengan minyak secukupnya hingga matang, harum, dan berminyak.",
+      "Bumbui dengan garam, sedikit gula, dan air jeruk nipis, lalu masukkan kentang goreng dan aduk hingga terbalut sambal merata.",
+      "Matikan api dan sajikan."
+    ]
+  },
+  {
+    "id": "RCP-050",
+    "nama_resep": "Wortel Kacang Panjang Bumbu Kuning",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Gurih Rempah",
+    "bahan_utama": [
+      "wortel",
+      "kacang panjang"
+    ],
+    "bumbu": [
+      "kunyit",
+      "bawang putih",
+      "bawang merah",
+      "lada",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong wortel dan kacang panjang sesuai selera, iris halus daun jeruk, lalu haluskan kunyit, bawang putih, dan bawang merah.",
+      "Tumis bumbu halus bersama irisan daun jeruk dengan minyak goreng hingga harum dan matang.",
+      "Masukkan potongan wortel dan kacang panjang, lalu tuangkan sedikit air.",
+      "Tambahkan lada, garam, dan sedikit gula, lalu masak hingga sayuran empuk dan bumbu meresap.",
+      "Koreksi rasa, matikan api, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-051",
+    "nama_resep": "Sup Ayam Wortel Kentang",
+    "daerah": "Nusantara",
+    "waktu_masak": "35 Menit",
+    "tag_rasa": "Gurih Hangat",
+    "bahan_utama": [
+      "ayam",
+      "wortel",
+      "kentang",
+      "tomat"
+    ],
+    "bumbu": [
+      "bawang putih",
+      "bawang merah",
+      "lada",
+      "jahe"
+    ],
+    "bahan_pelengkap": [
+      "daun bawang",
+      "seledri",
+      "pala bubuk",
+      "bawang goreng",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong ayam, kupas dan potong wortel serta kentang, belah tomat, memarkan jahe, serta iris bawang putih, bawang merah, daun bawang, dan seledri.",
+      "Rebus potongan ayam bersama jahe di air mendidih hingga mulai empuk dan buang buih yang mengapung di permukaan.",
+      "Tumis bawang putih dan bawang merah dengan sedikit minyak hingga harum, lalu masukkan ke dalam panci sup.",
+      "Masukkan potongan wortel dan kentang, bumbui lada, pala bubuk, garam, dan sedikit gula, lalu masak hingga empuk.",
+      "Masukkan potongan tomat, daun bawang, dan seledri sesaat sebelum diangkat, lalu sajikan hangat dengan bawang goreng."
+    ]
+  },
+  {
+    "id": "RCP-052",
+    "nama_resep": "Ayam Suwir Bumbu Kemangi",
+    "daerah": "Khas Manado / Nusantara",
+    "waktu_masak": "30 Menit",
+    "tag_rasa": "Pedas Aromatik",
+    "bahan_utama": [
+      "ayam",
+      "tomat"
+    ],
+    "bumbu": [
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "serai",
+      "daun jeruk",
+      "jahe"
+    ],
+    "bahan_pelengkap": [
+      "daun kemangi",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Rebus atau kukus dada ayam hingga matang, biarkan agak dingin, lalu suwir-suwir dagingnya sesuai selera.",
+      "Haluskan kasar cabai, bawang merah, bawang putih, dan jahe, lalu memarkan serai dan sobek daun jeruk.",
+      "Tumis bumbu halus bersama serai dan daun jeruk dengan minyak goreng hingga harum dan matang.",
+      "Masukkan ayam suwir, potongan tomat, dan sedikit air kaldu rebusan ayam, lalu aduk rata.",
+      "Bumbui garam dan gula, masak hingga bumbu meresap, lalu masukkan daun kemangi dan aduk sebentar sebelum disajikan."
+    ]
+  },
+  {
+    "id": "RCP-053",
+    "nama_resep": "Gulai Tahu Tempe Santan",
+    "daerah": "Khas Sumatera / Jawa",
+    "waktu_masak": "30 Menit",
+    "tag_rasa": "Gurih Santan",
+    "bahan_utama": [
+      "tahu",
+      "tempe",
+      "kacang panjang"
+    ],
+    "bumbu": [
+      "kunyit",
+      "jahe",
+      "lengkuas",
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "kemiri",
+      "ketumbar",
+      "serai",
+      "daun jeruk",
+      "daun salam"
+    ],
+    "bahan_pelengkap": [
+      "santan",
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Potong tahu, tempe, dan kacang panjang sesuai selera, memarkan lengkuas dan serai, lalu haluskan kunyit, jahe, bawang merah, bawang putih, cabai, kemiri, dan ketumbar.",
+      "Tumis bumbu halus bersama lengkuas, serai, daun jeruk, dan daun salam dengan minyak goreng hingga harum dan matang.",
+      "Tuangkan santan dan masak dengan api sedang sambil terus diaduk perlahan agar santan tidak pecah.",
+      "Masukkan potongan tahu, tempe, dan kacang panjang, bumbui garam serta sedikit gula, lalu masak hingga empuk.",
+      "Koreksi rasa, matikan api, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-054",
+    "nama_resep": "Tumis Tempe Wortel Kacang Panjang",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "20 Menit",
+    "tag_rasa": "Gurih Ringan",
+    "bahan_utama": [
+      "tempe",
+      "wortel",
+      "kacang panjang"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "lada",
+      "daun salam"
+    ],
+    "bahan_pelengkap": [
+      "kecap manis",
+      "saus tiram",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong dadu tempe lalu goreng setengah matang, potong wortel dan kacang panjang, serta iris bawang merah, bawang putih, dan cabai.",
+      "Tumis irisan bawang merah, bawang putih, dan cabai bersama daun salam dengan minyak goreng hingga harum.",
+      "Masukkan potongan wortel dan kacang panjang beserta sedikit air, lalu masak hingga mulai empuk.",
+      "Masukkan potongan tempe, kecap manis, saus tiram, lada, garam, dan sedikit gula, lalu aduk rata.",
+      "Masak hingga sayuran matang dan bumbu meresap, lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-055",
+    "nama_resep": "Ikan Goreng Bumbu Kunyit",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "25 Menit",
+    "tag_rasa": "Gurih Rempah",
+    "bahan_utama": [
+      "ikan"
+    ],
+    "bumbu": [
+      "kunyit",
+      "bawang putih",
+      "ketumbar",
+      "jahe"
+    ],
+    "bahan_pelengkap": [
+      "air jeruk nipis",
+      "garam",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Bersihkan ikan, kerat bagian badannya agar bumbu meresap, lalu lumuri air jeruk nipis selama 10 menit.",
+      "Haluskan kunyit, bawang putih, ketumbar, jahe, dan garam.",
+      "Lumuri seluruh permukaan ikan dengan bumbu halus dan diamkan sekitar 15 hingga 20 menit.",
+      "Panaskan minyak goreng cukup banyak dengan api sedang, lalu goreng ikan hingga matang merata dan garing di luar.",
+      "Angkat, tiriskan minyaknya, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-056",
+    "nama_resep": "Pepes Ikan Bumbu Kuning",
+    "daerah": "Khas Sunda / Jawa Barat",
+    "waktu_masak": "40 Menit",
+    "tag_rasa": "Gurih Aromatik",
+    "bahan_utama": [
+      "ikan",
+      "tomat"
+    ],
+    "bumbu": [
+      "kunyit",
+      "jahe",
+      "kemiri",
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "serai",
+      "daun salam",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "daun kemangi",
+      "daun pisang",
+      "air jeruk nipis",
+      "garam",
+      "gula pasir"
+    ],
+    "langkah_memasak": [
+      "Bersihkan ikan, lumuri air jeruk nipis dan garam sebentar, lalu haluskan kunyit, jahe, kemiri, bawang merah, bawang putih, dan cabai.",
+      "Campurkan ikan dengan bumbu halus, potongan tomat, daun kemangi, garam, dan sedikit gula hingga rata.",
+      "Letakkan ikan berbumbu di atas daun pisang bersama serai memar, daun salam, dan daun jeruk, lalu bungkus rapat.",
+      "Kukus selama sekitar 25 hingga 30 menit hingga ikan matang dan bumbu meresap.",
+      "Angkat, lalu panggang sebentar di atas wajan panggangan sebelum disajikan agar aromanya semakin harum."
+    ]
+  },
+  {
+    "id": "RCP-057",
+    "nama_resep": "Tumis Tahu Kol Bumbu Bawang",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "15 Menit",
+    "tag_rasa": "Gurih Ringan",
+    "bahan_utama": [
+      "tahu",
+      "kol",
+      "tomat"
+    ],
+    "bumbu": [
+      "bawang putih",
+      "bawang merah",
+      "cabai",
+      "lada"
+    ],
+    "bahan_pelengkap": [
+      "saus tiram",
+      "kecap asin",
+      "garam",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong tahu lalu goreng setengah matang, rajang kol, belah tomat, serta iris bawang putih, bawang merah, dan cabai.",
+      "Tumis irisan bawang putih, bawang merah, dan cabai dengan minyak goreng hingga harum.",
+      "Masukkan potongan tahu dan kol bersama sedikit air, lalu aduk rata.",
+      "Tambahkan saus tiram, kecap asin, lada, garam, dan potongan tomat, lalu masak hingga kol layu dan bumbu meresap.",
+      "Koreksi rasa, matikan api, dan sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-058",
+    "nama_resep": "Telur Bumbu Balado Kentang",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "30 Menit",
+    "tag_rasa": "Pedas Gurih",
+    "bahan_utama": [
+      "telur",
+      "kentang",
+      "tomat"
+    ],
+    "bumbu": [
+      "cabai",
+      "bawang merah",
+      "bawang putih",
+      "daun jeruk"
+    ],
+    "bahan_pelengkap": [
+      "garam",
+      "gula pasir",
+      "minyak goreng"
+    ],
+    "langkah_memasak": [
+      "Rebus telur hingga matang lalu kupas dan goreng berkulit, serta kupas dan potong dadu kentang lalu goreng hingga matang.",
+      "Ulek atau giling kasar cabai, bawang merah, bawang putih, dan tomat.",
+      "Tumis bumbu balado bersama daun jeruk dengan minyak secukupnya hingga matang, harum, dan berminyak.",
+      "Bumbui dengan garam dan sedikit gula, lalu masukkan telur dan kentang goreng dan aduk perlahan.",
+      "Pastikan seluruh bagian terbalut sambal merata, matikan api, dan sajikan."
+    ]
+  },
+  {
+    "id": "RCP-059",
+    "nama_resep": "Tumis Ayam Jagung Wortel",
+    "daerah": "Masakan Rumahan",
+    "waktu_masak": "25 Menit",
+    "tag_rasa": "Gurih Manis",
+    "bahan_utama": [
+      "ayam",
+      "jagung",
+      "wortel"
+    ],
+    "bumbu": [
+      "bawang putih",
+      "bawang merah",
+      "jahe",
+      "lada"
+    ],
+    "bahan_pelengkap": [
+      "saus tiram",
+      "kecap asin",
+      "daun bawang",
+      "garam",
+      "gula pasir",
+      "minyak goreng",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong kecil daging ayam, pipil jagung manis, potong dadu atau serong wortel, serta iris bawang putih, bawang merah, jahe, dan daun bawang.",
+      "Tumis bawang putih, bawang merah, dan jahe dengan minyak goreng hingga harum.",
+      "Masukkan potongan ayam dan aduk hingga berubah warna serta matang di permukaan.",
+      "Tambahkan jagung, wortel, sedikit air, saus tiram, kecap asin, lada, garam, dan sedikit gula, lalu masak hingga empuk.",
+      "Masukkan irisan daun bawang sesaat sebelum diangkat, aduk rata, lalu sajikan hangat."
+    ]
+  },
+  {
+    "id": "RCP-060",
+    "nama_resep": "Lodeh Terong & Kacang Panjang",
+    "daerah": "Khas Jawa",
+    "waktu_masak": "30 Menit",
+    "tag_rasa": "Gurih Santan",
+    "bahan_utama": [
+      "terong",
+      "kacang panjang",
+      "tahu"
+    ],
+    "bumbu": [
+      "bawang merah",
+      "bawang putih",
+      "cabai",
+      "lengkuas",
+      "daun salam",
+      "kemiri",
+      "ketumbar"
+    ],
+    "bahan_pelengkap": [
+      "santan",
+      "terasi",
+      "garam",
+      "gula merah",
+      "air"
+    ],
+    "langkah_memasak": [
+      "Potong terong, kacang panjang, dan tahu sesuai selera, memarkan lengkuas, lalu haluskan bawang merah, bawang putih, cabai, kemiri, ketumbar, dan sedikit terasi.",
+      "Didihkan santan encer bersama bumbu halus, lengkuas, dan daun salam sambil terus diaduk perlahan.",
+      "Masukkan potongan terong, kacang panjang, dan tahu, lalu masak hingga sayuran mulai empuk.",
+      "Tuangkan santan kental, bumbui garam dan gula merah secukupnya, lalu masak dengan api kecil sambil diaduk agar santan tidak pecah.",
+      "Koreksi rasa gurihnya, matikan api, dan sajikan hangat."
+    ]
+  }
+]
