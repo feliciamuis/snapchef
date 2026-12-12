@@ -1,0 +1,624 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapChef — Beranda</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2C4A3E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#21382F',
+        'primary-container': '#E8F0EC',
+        'on-primary-container': '#2C4A3E',
+        'secondary': '#55615B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E5E0D8',
+        'on-secondary-container': '#1E2421',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#92400E',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FAF8F5',
+        'on-background': '#1E2421',
+        'surface': '#FAF8F5',
+        'on-surface': '#1E2421',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F1EB',
+        'surface-container': '#EFECE5',
+        'surface-container-high': '#E5E0D8',
+        'on-surface-variant': '#55615B',
+        'outline': '#727974',
+        'outline-variant': '#E5E0D8',
+        'scrim': '#1E2421',
+        'cat-protein': '#C2410C',
+        'cat-sayuran': '#2C4A3E',
+        'cat-bumbu-utama': '#B91C1C',
+        'cat-aromatik': '#D97706',
+        'cat-rempah': '#6D4C41',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'serif'],
+        'headline': ['"Playfair Display"', 'serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-hero {
+      animation: fadeInUp 220ms cubic-bezier(0.2, 0, 0, 1) both;
+      animation-delay: var(--hero-delay, 0ms);
+    }
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 220ms cubic-bezier(0.2, 0, 0, 1), transform 220ms cubic-bezier(0.2, 0, 0, 1);
+      transition-delay: calc(var(--stagger-index, 0) * 50ms);
+    }
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- 1. FLOATING PILL NAVBAR -->
+    <header class="sticky top-0 z-40 w-full max-w-7xl mx-auto px-4 sm:px-8 pt-4 sm:pt-5 pb-2">
+      <div id="floating-navbar-pill" class="w-full h-16 px-4 sm:px-5 rounded-full bg-surface-container-lowest border border-outline-variant shadow-[0_2px_12px_rgba(30,36,33,0.03)] flex items-center justify-between gap-2 sm:gap-4 transition-all duration-200">
+        <a href="./landingpage.html" class="flex items-center gap-2.5 text-on-surface shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded-lg">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M11.5 28.5C6.2 27.6 3.5 23.2 4.2 18.2C4.8 13.7 8.8 10.6 13.4 11.4C15.2 6.8 19.3 4 24 4C28.7 4 32.8 6.8 34.6 11.4C39.2 10.6 43.2 13.7 43.8 18.2C44.5 23.2 41.8 27.6 36.5 28.5H11.5Z" fill="#2C4A3E" stroke="#1E2421" stroke-width="2.5" stroke-linejoin="round"></path>
+            <path d="M11.8 26.2C8 25.4 6 22.1 6.6 18.5C7.1 15.3 10.1 13.1 13.5 13.9C14.5 14.1 15.2 13.5 15.4 12.6C16.4 8.6 19.9 6.3 24 6.3C28.1 6.3 31.6 8.6 32.6 12.6C32.8 13.5 33.5 14.1 34.5 13.9C37.9 13.1 40.9 15.3 41.4 18.5C42 22.1 40 25.4 36.2 26.2" stroke="#F4F1EB" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M11.5 34.5V37.2C11.5 40.4 17.2 42.5 24 42.5C30.8 42.5 36.5 40.4 36.5 37.2V34.5H11.5Z" fill="#2C4A3E" stroke="#1E2421" stroke-width="2.4" stroke-linejoin="round"></path>
+            <path d="M13.6 37.2C14.4 39.2 18.6 40.4 24 40.4C29.4 40.4 33.6 39.2 34.4 37.2" stroke="#F4F1EB" stroke-width="1.3" stroke-linecap="round"></path>
+            <rect x="13.2" y="16" width="4.2" height="2.4" rx="1" fill="#1E2421"></rect>
+            <path d="M10.5 21.5C10.5 19.6 12 18.2 13.8 18.2H18.2L20 15.3C20.5 14.5 21.3 14.1 22.2 14.1H25.8C26.7 14.1 27.5 14.5 28 15.3L29.8 18.2H34.2C36 18.2 37.5 19.6 37.5 21.5V33.2C37.5 35 36 36.5 34.2 36.5H13.8C12 36.5 10.5 35 10.5 33.2V21.5Z" fill="#2C4A3E" stroke="#1E2421" stroke-width="2.4" stroke-linejoin="round"></path>
+            <path d="M11.8 23.2V21.4C11.8 20.3 12.7 19.4 13.8 19.4H18.9L20.8 16.2C21.1 15.6 21.7 15.3 22.3 15.3H25.7C26.3 15.3 26.9 15.6 27.2 16.2L29.1 19.4H34.2C35.3 19.4 36.2 20.3 36.2 21.4V23.2H11.8Z" fill="#F4F1EB"></path>
+            <rect x="31.4" y="20.4" width="3.4" height="1.9" rx="0.8" fill="#2C4A3E"></rect>
+            <circle cx="24" cy="28" r="8.2" fill="#1E2421"></circle>
+            <circle cx="24" cy="28" r="6.7" fill="#F4F1EB"></circle>
+            <circle cx="24" cy="28" r="5.1" fill="#1E2421"></circle>
+            <circle cx="24" cy="28" r="4.1" fill="#2C4A3E" stroke="#F4F1EB" stroke-width="0.9"></circle>
+            <circle cx="24" cy="28" r="2.7" fill="#1E2421"></circle>
+            <circle cx="22.4" cy="26.4" r="1.2" fill="#FFFFFF"></circle>
+            <circle cx="25.8" cy="29.7" r="0.65" fill="#FFFFFF"></circle>
+          </svg>
+          <span class="inline-flex items-baseline text-[21px] leading-none tracking-[-0.015em]">
+            <span class="font-title font-bold text-primary">Snap</span><span class="font-display italic font-semibold text-on-surface">Chef</span>
+          </span>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-8">
+          <a href="./landingpage.html" aria-current="page" class="font-label text-label-lg font-semibold text-on-surface border-b-2 border-primary pb-0.5">Beranda</a>
+          <a href="./scanner.html" class="font-label text-label-lg font-medium text-on-surface-variant hover:text-on-surface transition-all duration-150 pb-0.5">Scanner AI</a>
+          <a href="./detailresep.html" class="font-label text-label-lg font-medium text-on-surface-variant hover:text-on-surface transition-all duration-150 pb-0.5">Koleksi Resep</a>
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="./scanner.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3.5 sm:px-5 min-h-[44px] py-2 rounded-full bg-primary hover:bg-primary-hover active:scale-[0.98] text-on-primary font-label text-[13px] font-semibold transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 cursor-pointer whitespace-nowrap">
+            <span class="material-symbols-outlined text-[17px]" aria-hidden="true">photo_camera</span>
+            <span>Scan Bahan</span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-menu" aria-label="Buka menu navigasi" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full text-on-surface hover:bg-surface-container-low active:scale-[0.98] transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 cursor-pointer">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <nav id="mobile-nav-menu" aria-label="Navigasi mobile" class="hidden md:hidden mt-2 rounded-2xl bg-surface-container-lowest border border-outline-variant shadow-[0_8px_24px_rgba(30,36,33,0.08)] p-2.5 flex-col gap-1">
+        <a href="./landingpage.html" aria-current="page" class="min-h-[44px] flex items-center px-4 py-2.5 rounded-xl bg-primary-container text-primary font-label text-label-lg font-semibold">Beranda</a>
+        <a href="./scanner.html" class="min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg font-medium transition-colors duration-150">Scanner AI</a>
+        <a href="./detailresep.html" class="min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg font-medium transition-colors duration-150">Koleksi Resep</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. CENTERED EDITORIAL HERO + FULL-WIDTH BOTTOM PHOTO -->
+      <section class="w-full bg-surface">
+        <div class="max-w-3xl mx-auto px-4 sm:px-8 pt-10 sm:pt-12 pb-8 sm:pb-10 flex flex-col items-center text-center gap-5">
+          <p class="animate-hero font-label text-[11px] font-semibold uppercase tracking-[0.16em] text-on-surface-variant" style="--hero-delay: 0ms;">
+            KURASI KULINER NUSANTARA · DETEKSI BAHAN PINTAR
+          </p>
+
+          <h1 class="animate-hero text-[32px] sm:text-[42px] lg:text-[52px] leading-[1.12] tracking-[-0.02em] text-on-surface text-balance" style="--hero-delay: 60ms;">
+            <span class="block font-title font-bold">Merawat rasa dari</span>
+            <span class="block font-display italic font-semibold text-primary">setiap bahan dapur.</span>
+          </h1>
+
+          <p class="animate-hero font-body text-[15px] leading-[1.6] text-on-surface-variant max-w-[520px] text-pretty" style="--hero-delay: 120ms;">
+            Abadikan potret bahan segar maupun rempah di meja dapur Anda. Kami mengurasi hidangan klasik Nusantara yang siap disajikan.
+          </p>
+
+          <div class="animate-hero pt-1" style="--hero-delay: 180ms;">
+            <a href="#simulasi-kulkas" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 min-h-[44px] py-2.5 rounded-md bg-primary text-on-primary font-label text-label-lg hover:bg-primary-hover active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-all duration-state-change ease-state-change cursor-pointer">
+              <span>Pindai Bahan Dapur</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Full-Width Edge-to-Edge Hero Photograph -->
+        <div class="relative w-full border-b border-outline-variant overflow-hidden">
+          <img src="./fotolandingpage.jpeg" alt="Sajian klasik Nusantara di atas meja batu krem hangat dengan aksen serai dan daun jeruk" class="w-full h-[240px] sm:h-[360px] lg:h-[450px] object-cover object-center block">
+          <div class="pointer-events-none absolute inset-x-0 top-0 h-[15%] bg-gradient-to-b from-surface via-surface/40 to-transparent" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- 3. INTERACTIVE "SIMULASI ISI KULKAS" PLAYGROUND -->
+      <section id="simulasi-kulkas" class="bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 py-14 lg:py-16">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+            <!-- Left Side: Interactive Ingredient Chips -->
+            <div class="lg:col-span-6 flex flex-col gap-6">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-sm uppercase tracking-[0.16em] text-on-surface-variant">KURASI INTERAKTIF</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+                  Pilih Bahan yang Tersedia di Dapur Anda
+                </h2>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Tandai bahan segar maupun rempah di bawah ini untuk melihat bagaimana SnapChef meracik rekomendasi hidangan klasik secara seketika.
+                </p>
+              </div>
+
+              <div id="fridge-pills" class="flex flex-wrap gap-2.5">
+                <!-- Selected Pills -->
+                <button type="button" data-ingredient="Ayam" data-selected="true" style="--stagger-index: 0;" class="reveal-item fridge-pill inline-flex items-center gap-2 px-4 min-h-[44px] py-2 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-all duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                  <span>Ayam</span>
+                </button>
+                <button type="button" data-ingredient="Kunyit" data-selected="true" style="--stagger-index: 1;" class="reveal-item fridge-pill inline-flex items-center gap-2 px-4 min-h-[44px] py-2 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-all duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                  <span>Kunyit</span>
+                </button>
+                <button type="button" data-ingredient="Serai" data-selected="true" style="--stagger-index: 2;" class="reveal-item fridge-pill inline-flex items-center gap-2 px-4 min-h-[44px] py-2 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-all duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                  <span>Serai</span>
+                </button>
+                <button type="button" data-ingredient="Bawang Merah" data-selected="true" style="--stagger-index: 3;" class="reveal-item fridge-pill inline-flex items-center gap-2 px-4 min-h-[44px] py-2 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-all duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                  <span>Bawang Merah</span>
+                </button>
+
+                <!-- Unselected Pills -->
+                <button type="button" data-ingredient="Tempe" data-selected="false" style="--stagger-index: 4;" class="reveal-item fridge-pill inline-flex items-center gap-2 px-4 min-h-[44px] py-2 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-primary active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 font-label text-label-md transition-all duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true">add_circle</span>
+                  <span>Tempe</span>
+                </button>
+                <button type="button" data-ingredient="Tomat" data-selected="false" style="--stagger-index: 5;" class="reveal-item fridge-pill inline-flex items-center gap-2 px-4 min-h-[44px] py-2 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-primary active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 font-label text-label-md transition-all duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true">add_circle</span>
+                  <span>Tomat</span>
+                </button>
+                <button type="button" data-ingredient="Cabai" data-selected="false" style="--stagger-index: 6;" class="reveal-item fridge-pill inline-flex items-center gap-2 px-4 min-h-[44px] py-2 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-primary active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 font-label text-label-md transition-all duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true">add_circle</span>
+                  <span>Cabai</span>
+                </button>
+                <button type="button" data-ingredient="Kacang Panjang" data-selected="false" style="--stagger-index: 7;" class="reveal-item fridge-pill inline-flex items-center gap-2 px-4 min-h-[44px] py-2 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-primary active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 font-label text-label-md transition-all duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true">add_circle</span>
+                  <span>Kacang Panjang</span>
+                </button>
+                <button type="button" data-ingredient="Telur" data-selected="false" style="--stagger-index: 8;" class="reveal-item fridge-pill inline-flex items-center gap-2 px-4 min-h-[44px] py-2 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-primary active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 font-label text-label-md transition-all duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true">add_circle</span>
+                  <span>Telur</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right Side: Live-Updating Recipe Spotlight Card -->
+            <div class="lg:col-span-6 reveal-item" style="--stagger-index: 2;">
+              <article class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant">
+                <div class="relative overflow-hidden">
+                  <img id="spotlight-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBhAihXQEzdbdZUzvb6q0YJ9o2FpEw8CflCT6tLPNSgIZ-G1iQlbF6iF4Qxhmz40kMQf73NwgFWO-cVvX-1KpGivWVkWAoWtRVBcvzBLR3sfhezkkbNRbjcZbPZiXZZY9ZiuGnKZ2Ll_a21xhgDg0P00WJFEwH1LbuSTdRUgKh1BdjeClebB73qNHx4A1fJRoH91UUCIeigLMksOAmlDfyL6o-u3XR1IPu9KFaMfoUNxC-PuFCv63B1qIC5UsU" alt="Ayam Goreng Kunyit Serai" class="w-full h-64 object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]">
+                  <span id="spotlight-match" class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm tabular-nums">
+                    92% selaras dengan bahan Anda
+                  </span>
+                  <span id="spotlight-time" class="absolute top-4 right-4 px-3 py-1 rounded-full bg-surface-container-lowest/95 text-on-surface font-label text-label-sm tabular-nums">
+                    20 Menit
+                  </span>
+                </div>
+
+                <div class="p-6 flex flex-col gap-4">
+                  <div class="flex flex-col gap-1.5">
+                    <h3 id="spotlight-title" class="font-headline text-headline-md text-on-surface">
+                      Ayam Goreng Kunyit Serai
+                    </h3>
+                    <p id="spotlight-missing" class="inline-flex items-center gap-1.5 font-body text-body-md text-on-warning-container">
+                      <span class="material-symbols-outlined text-body-md text-on-warning-container" aria-hidden="true">shopping_basket</span>
+                      <span>Lengkapi dengan: Lengkuas</span>
+                    </p>
+                  </div>
+
+                  <div class="pt-3 flex flex-wrap items-center justify-between gap-4 border-t border-outline-variant">
+                    <span class="font-body text-body-sm text-on-surface-variant">Pilihan utama dari bahan terpilih</span>
+                    <a href="./detailresep.html" class="inline-flex items-center justify-center min-h-[44px] py-2.5 px-4 rounded-md bg-surface-container-low hover:bg-surface-container text-on-surface border border-outline-variant font-label text-label-lg active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-all duration-state-change ease-state-change cursor-pointer">
+                      Telusuri Resep Lengkap →
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CURATED NUSANTARA DISH SHOWCASE -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-8 py-14 lg:py-16 flex flex-col gap-8">
+        <div class="flex flex-col gap-2 max-w-2xl">
+          <span class="font-label text-label-sm uppercase tracking-[0.16em] text-on-surface-variant">KHAZANAH RASA</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
+            Sajian Klasik dari Bahan Pilihan
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <!-- Dish 1 -->
+          <a href="./detailresep.html" style="--stagger-index: 0;" class="reveal-item relative rounded-xl overflow-hidden aspect-[4/3] bg-on-surface border border-outline-variant block group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrADpYKM6k7t_ImieRKp_DyInsTTxwRaTE2SMuOfv5bGjJEaonwkhjeF2V1J5HvTtoO5FdZQ-cM6GM9w5y0Zv35DAxaI2wQFp266-I-c-H8p5TtLUSF1xfaZBGdleVwNsGqEYRL5Hnwf_L44lPvzQErARJd6hArJxgEULJDQwGR9KQnRbxh0oXuxaMrYeiOPV4HxdWhkNFy9r95MqXOya4uORl_YZ1p3qJ55A5qEmTtXsbHdWC4mkW7_O32U" alt="Soto Ayam Lamongan" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]">
+            <div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/35 to-transparent"></div>
+            <div class="absolute top-4 left-4 flex items-center gap-2">
+              <span class="px-3 py-1 rounded-full bg-surface-container-lowest/95 text-on-surface font-label text-label-sm tabular-nums">35 mnt</span>
+              <span class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm tabular-nums">6 bahan</span>
+            </div>
+            <div class="absolute bottom-5 left-5 right-5 flex flex-col gap-1">
+              <h3 class="font-headline text-headline-md text-surface">Soto Ayam Lamongan</h3>
+              <p class="font-body text-body-sm text-surface/85">Kuah kuning gurih dengan serai, kunyit, dan kemiri sangrai.</p>
+            </div>
+          </a>
+
+          <!-- Dish 2 -->
+          <a href="./detailresep.html" style="--stagger-index: 1;" class="reveal-item relative rounded-xl overflow-hidden aspect-[4/3] bg-on-surface border border-outline-variant block group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAaxoxZqy2U88yZZJFtavKhmSJlNgomI4zu2hoF9Gqra_PM29l8SKLAjBGMg2vRrerBQPfG2p7vVbwlvv_g61C5SmIlfECKMSvMk9UM8AzPbXEHtzXwNoEDp2VxkqvCbZfUw9xA5K2m-yJCfqxBBsfeEBeh7JMaPWGCeUoOnVti7pEF_g9cyJoJZMu7VIjIHw7LZq6TQfF2q4qMD99WB7HXlYJ5nVhUn7bXujAOAP0X6UcRGd2hTLvfuGgbg80DsdwCwg" alt="Tumis Kacang Panjang Tempe" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]">
+            <div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/35 to-transparent"></div>
+            <div class="absolute top-4 left-4 flex items-center gap-2">
+              <span class="px-3 py-1 rounded-full bg-surface-container-lowest/95 text-on-surface font-label text-label-sm tabular-nums">15 mnt</span>
+              <span class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm tabular-nums">5 bahan</span>
+            </div>
+            <div class="absolute bottom-5 left-5 right-5 flex flex-col gap-1">
+              <h3 class="font-headline text-headline-md text-surface">Tumis Kacang Panjang Tempe</h3>
+              <p class="font-body text-body-sm text-surface/85">Menu rumahan cepat saji dengan tumisan bawang merah dan cabai.</p>
+            </div>
+          </a>
+
+          <!-- Dish 3 -->
+          <a href="./detailresep.html" style="--stagger-index: 2;" class="reveal-item relative rounded-xl overflow-hidden aspect-[4/3] bg-on-surface border border-outline-variant block group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAussDo6rCvyOdrjHDxZ1BKgCavqSwkkCL77eRdhmrgYy7iLid6DHA7AXY2ctxdiH_s0eDnY_Fu4mfVnpFYA-bs3PI60qegLeyvvSJdC7xnAimleBS29BHsO1Do_8b0dWh9CKmwsccTiH0FGH2RWAscj9vb3F0unt2RthdowRufd6Iz2q844rroP6OEdbnCwRABLi5ZVBEbH8z1NzOBcZuL5ZDuqudXoIDduHmnRHAuU0MvzL9-ZxEwSx2hh7rN5aS7cXRCEA" alt="Sambal Goreng Kentang" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]">
+            <div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/35 to-transparent"></div>
+            <div class="absolute top-4 left-4 flex items-center gap-2">
+              <span class="px-3 py-1 rounded-full bg-surface-container-lowest/95 text-on-surface font-label text-label-sm tabular-nums">25 mnt</span>
+              <span class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm tabular-nums">5 bahan</span>
+            </div>
+            <div class="absolute bottom-5 left-5 right-5 flex flex-col gap-1">
+              <h3 class="font-headline text-headline-md text-surface">Sambal Goreng Kentang</h3>
+              <p class="font-body text-body-sm text-surface/85">Balutan bumbu cabai merah dan daun jeruk yang harum menggoda.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5. FOREST GREEN AI ENGINE SHOWCASE -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-8 pb-14">
+        <div class="reveal-item rounded-xl bg-primary text-on-primary p-6 sm:p-12 lg:p-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center" style="--stagger-index: 0;">
+
+          <div class="lg:col-span-7 flex flex-col gap-4">
+            <span class="font-label text-label-sm uppercase tracking-[0.16em] text-primary-container">ARSITEKTUR AI</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-primary text-balance">
+              Kecerdasan Visual di Balik Dapur Nusantara
+            </h2>
+            <p class="font-body text-body-md text-primary-container text-pretty max-w-xl">
+              Dirancang untuk mengenali ragam bahan segar dan bumbu khas Nusantara secara visual dengan cermat dan seketika.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-xl bg-surface text-on-surface p-5 border border-outline-variant flex flex-col gap-4">
+              <div class="flex items-center justify-between border-b border-outline-variant pb-3">
+                <span class="font-label text-label-md text-on-surface">Deteksi Visual Bahan</span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-4">
+                <div class="relative rounded-md overflow-hidden border-2 border-primary">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9kivLxh9Z1bW9IGz7MzZgqu4z7MV2KxDz3f1WDZ_FwzKX0EwnowGNC-ILtroWW9jw3o0TXWLssxMBWUgihIj5vH3dIKcfjsNX5P-7zov1co7HcQxx_3-81YxaIx3xJHVzsrT-S9B5E_EsXNo767EK0mbt_pCkhPVkfjx7OSUB2QxoLz8hfBYM25kxkaHH0wzs9vC6T3UKfcE3ibu_TVpl9afKC_dKbTdOIaKLAopf3m-WInERnw" alt="Zoom kunyit" class="w-full h-32 object-cover">
+                  <span class="absolute bottom-2 left-2 px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-mono text-mono-sm tabular-nums">
+                    Kunyit 94%
+                  </span>
+                </div>
+                <div class="relative rounded-md overflow-hidden border-2 border-cat-aromatik">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcqIYZFZWJDogsuJhzm1xivKCfrMCfbnX3UxJxzQqPnDc-sNs1RhvOi9LoO86F4NWT74qMznNBmioX-YbS1Eif7O1GL2aU-NseBJv0FdB6wtC3GxyX9r0yW3qVmI9OC4hc7KiO19PKcV28aUex8VxZSsZjdiW3i9664uh-HI0fjIDCseNPjtO1IjXgVqZZpcxRTUK4n9iJhKPBHQ1gLtmq60juZpkYiNkwk7uMRD8bLeaXzxU" alt="Zoom jahe" class="w-full h-32 object-cover">
+                  <span class="absolute bottom-2 left-2 px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-mono text-mono-sm tabular-nums">
+                    Jahe 91%
+                  </span>
+                </div>
+              </div>
+
+              <p class="font-body text-body-sm text-on-surface-variant">
+                Identifikasi otomatis ragam bumbu dapur dalam satu tangkapan kamera.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 6. CLOSING BANNER -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-8 pb-16">
+        <div class="reveal-item rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant grid grid-cols-1 lg:grid-cols-12 items-center" style="--stagger-index: 0;">
+          <div class="lg:col-span-6 h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAst9hjdj__OwKXsSVxlOklATXkAJmax3o-i70V44ojMlefQyoHwiwKKEi4hmRy36dIBqSaicwOD94aTcEJS_89f9PSSoNtKf0sA4bmSjLA6VY5Ly_FL6-3n4ON2B5GklMOPHnsV9_Rb-zk9SSeqN-xxPQv9vO8v4siz2z9oHckiyzaLnJwxQ_5y2RZyhABYOeJngcq-XQfKfclWIfTJmngUjBOe7f5pLu64bOw7c5sl9bbTaR6JIEPFbgn1lEDloM" alt="Tangan menata hidangan hangat Nusantara di mangkuk keramik" class="w-full h-72 lg:h-full object-cover">
+          </div>
+          <div class="lg:col-span-6 p-6 sm:p-12 flex flex-col items-start gap-5">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+              Siap Meracik Hidangan Hari Ini?
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              Unggah potret bahan pangan yang tersedia di dapur Anda dan temukan inspirasi kuliner Nusantara terbaik.
+            </p>
+            <a href="./scanner.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 min-h-[44px] py-2.5 rounded-md bg-primary text-on-primary font-label text-label-lg hover:bg-primary-hover active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-all duration-state-change ease-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">photo_camera</span>
+              <span>Mulai Scan Sekarang</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <a href="./landingpage.html" class="flex items-center gap-2.5 text-on-surface shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded-lg">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M11.5 28.5C6.2 27.6 3.5 23.2 4.2 18.2C4.8 13.7 8.8 10.6 13.4 11.4C15.2 6.8 19.3 4 24 4C28.7 4 32.8 6.8 34.6 11.4C39.2 10.6 43.2 13.7 43.8 18.2C44.5 23.2 41.8 27.6 36.5 28.5H11.5Z" fill="#2C4A3E" stroke="#1E2421" stroke-width="2.5" stroke-linejoin="round"></path>
+            <path d="M11.8 26.2C8 25.4 6 22.1 6.6 18.5C7.1 15.3 10.1 13.1 13.5 13.9C14.5 14.1 15.2 13.5 15.4 12.6C16.4 8.6 19.9 6.3 24 6.3C28.1 6.3 31.6 8.6 32.6 12.6C32.8 13.5 33.5 14.1 34.5 13.9C37.9 13.1 40.9 15.3 41.4 18.5C42 22.1 40 25.4 36.2 26.2" stroke="#F4F1EB" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M11.5 34.5V37.2C11.5 40.4 17.2 42.5 24 42.5C30.8 42.5 36.5 40.4 36.5 37.2V34.5H11.5Z" fill="#2C4A3E" stroke="#1E2421" stroke-width="2.4" stroke-linejoin="round"></path>
+            <path d="M13.6 37.2C14.4 39.2 18.6 40.4 24 40.4C29.4 40.4 33.6 39.2 34.4 37.2" stroke="#F4F1EB" stroke-width="1.3" stroke-linecap="round"></path>
+            <rect x="13.2" y="16" width="4.2" height="2.4" rx="1" fill="#1E2421"></rect>
+            <path d="M10.5 21.5C10.5 19.6 12 18.2 13.8 18.2H18.2L20 15.3C20.5 14.5 21.3 14.1 22.2 14.1H25.8C26.7 14.1 27.5 14.5 28 15.3L29.8 18.2H34.2C36 18.2 37.5 19.6 37.5 21.5V33.2C37.5 35 36 36.5 34.2 36.5H13.8C12 36.5 10.5 35 10.5 33.2V21.5Z" fill="#2C4A3E" stroke="#1E2421" stroke-width="2.4" stroke-linejoin="round"></path>
+            <path d="M11.8 23.2V21.4C11.8 20.3 12.7 19.4 13.8 19.4H18.9L20.8 16.2C21.1 15.6 21.7 15.3 22.3 15.3H25.7C26.3 15.3 26.9 15.6 27.2 16.2L29.1 19.4H34.2C35.3 19.4 36.2 20.3 36.2 21.4V23.2H11.8Z" fill="#F4F1EB"></path>
+            <rect x="31.4" y="20.4" width="3.4" height="1.9" rx="0.8" fill="#2C4A3E"></rect>
+            <circle cx="24" cy="28" r="8.2" fill="#1E2421"></circle>
+            <circle cx="24" cy="28" r="6.7" fill="#F4F1EB"></circle>
+            <circle cx="24" cy="28" r="5.1" fill="#1E2421"></circle>
+            <circle cx="24" cy="28" r="4.1" fill="#2C4A3E" stroke="#F4F1EB" stroke-width="0.9"></circle>
+            <circle cx="24" cy="28" r="2.7" fill="#1E2421"></circle>
+            <circle cx="22.4" cy="26.4" r="1.2" fill="#FFFFFF"></circle>
+            <circle cx="25.8" cy="29.7" r="0.65" fill="#FFFFFF"></circle>
+          </svg>
+          <span class="inline-flex items-baseline text-[21px] leading-none tracking-[-0.015em]">
+            <span class="font-title font-bold text-primary">Snap</span><span class="font-display italic font-semibold text-on-surface">Chef</span>
+          </span>
+        </a>
+
+        <nav aria-label="Navigasi footer" class="flex flex-wrap items-center gap-6">
+          <a href="./landingpage.html" aria-current="page" class="font-label text-label-md text-primary font-semibold transition-colors duration-state-change">Beranda</a>
+          <a href="./scanner.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change">Scanner AI</a>
+          <a href="./detailresep.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change">Koleksi Resep</a>
+        </nav>
+
+        <p class="font-body text-body-sm text-on-surface-variant">
+          Pemindai bahan masakan &amp; rekomendasi resep Nusantara berbasis AI.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // 1. Mobile Navigation Toggle
+      const menuToggle = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-nav-menu');
+      if (menuToggle && mobileMenu) {
+        const icon = menuToggle.querySelector('.material-symbols-outlined');
+        const closeMenu = () => {
+          mobileMenu.classList.add('hidden');
+          mobileMenu.classList.remove('flex');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          if (icon) icon.textContent = 'menu';
+        };
+        menuToggle.addEventListener('click', function () {
+          const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+          if (isOpen) {
+            closeMenu();
+          } else {
+            mobileMenu.classList.remove('hidden');
+            mobileMenu.classList.add('flex');
+            menuToggle.setAttribute('aria-expanded', 'true');
+            if (icon) icon.textContent = 'close';
+          }
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') closeMenu();
+        });
+      }
+
+      // 2. Floating Navbar Scroll Transition
+      const navbarPill = document.getElementById('floating-navbar-pill');
+      if (navbarPill) {
+        const onScroll = () => {
+          const scrolled = window.scrollY > 16;
+          navbarPill.classList.toggle('bg-surface-container-lowest/95', scrolled);
+          navbarPill.classList.toggle('backdrop-blur-md', scrolled);
+          navbarPill.classList.toggle('shadow-[0_6px_24px_rgba(30,36,33,0.08)]', scrolled);
+        };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+      }
+
+      // 3. Staggered Scroll Reveal (IntersectionObserver)
+      const revealItems = document.querySelectorAll('.reveal-item');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealItems.forEach(el => el.classList.add('is-visible'));
+      } else {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -24px 0px' });
+        revealItems.forEach(el => observer.observe(el));
+      }
+
+      // 4. Interactive Simulasi Isi Kulkas
+      const pills = document.querySelectorAll('.fridge-pill');
+      const spotlightTitle = document.getElementById('spotlight-title');
+      const spotlightMatch = document.getElementById('spotlight-match');
+      const spotlightTime = document.getElementById('spotlight-time');
+      const spotlightMissing = document.getElementById('spotlight-missing');
+      const spotlightImg = document.getElementById('spotlight-img');
+
+      function updateSpotlight() {
+        const selected = Array.from(pills)
+          .filter(p => p.dataset.selected === 'true')
+          .map(p => p.dataset.ingredient);
+
+        if (selected.includes('Tempe') && selected.includes('Kacang Panjang')) {
+          spotlightTitle.textContent = 'Tumis Kacang Panjang Tempe';
+          spotlightMatch.textContent = '95% selaras dengan bahan Anda';
+          spotlightTime.textContent = '15 Menit';
+          spotlightMissing.querySelector('span:last-child').textContent = 'Lengkapi dengan: Bawang Putih';
+          spotlightImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrAaxoxZqy2U88yZZJFtavKhmSJlNgomI4zu2hoF9Gqra_PM29l8SKLAjBGMg2vRrerBQPfG2p7vVbwlvv_g61C5SmIlfECKMSvMk9UM8AzPbXEHtzXwNoEDp2VxkqvCbZfUw9xA5K2m-yJCfqxBBsfeEBeh7JMaPWGCeUoOnVti7pEF_g9cyJoJZMu7VIjIHw7LZq6TQfF2q4qMD99WB7HXlYJ5nVhUn7bXujAOAP0X6UcRGd2hTLvfuGgbg80DsdwCwg';
+        } else if (selected.includes('Ayam') && selected.includes('Tomat')) {
+          spotlightTitle.textContent = 'Soto Ayam Lamongan';
+          spotlightMatch.textContent = '88% selaras dengan bahan Anda';
+          spotlightTime.textContent = '35 Menit';
+          spotlightMissing.querySelector('span:last-child').textContent = 'Lengkapi dengan: Kemiri';
+          spotlightImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrADpYKM6k7t_ImieRKp_DyInsTTxwRaTE2SMuOfv5bGjJEaonwkhjeF2V1J5HvTtoO5FdZQ-cM6GM9w5y0Zv35DAxaI2wQFp266-I-c-H8p5TtLUSF1xfaZBGdleVwNsGqEYRL5Hnwf_L44lPvzQErARJd6hArJxgEULJDQwGR9KQnRbxh0oXuxaMrYeiOPV4HxdWhkNFy9r95MqXOya4uORl_YZ1p3qJ55A5qEmTtXsbHdWC4mkW7_O32U';
+        } else {
+          const pct = Math.min(98, 68 + selected.length * 6);
+          spotlightTitle.textContent = 'Ayam Goreng Kunyit Serai';
+          spotlightMatch.textContent = pct + '% selaras dengan bahan Anda';
+          spotlightTime.textContent = '20 Menit';
+          spotlightMissing.querySelector('span:last-child').textContent = 'Lengkapi dengan: Lengkuas';
+          spotlightImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrBhAihXQEzdbdZUzvb6q0YJ9o2FpEw8CflCT6tLPNSgIZ-G1iQlbF6iF4Qxhmz40kMQf73NwgFWO-cVvX-1KpGivWVkWAoWtRVBcvzBLR3sfhezkkbNRbjcZbPZiXZZY9ZiuGnKZ2Ll_a21xhgDg0P00WJFEwH1LbuSTdRUgKh1BdjeClebB73qNHx4A1fJRoH91UUCIeigLMksOAmlDfyL6o-u3XR1IPu9KFaMfoUNxC-PuFCv63B1qIC5UsU';
+        }
+      }
+
+      pills.forEach(pill => {
+        pill.addEventListener('click', function () {
+          const isSelected = pill.dataset.selected === 'true';
+          pill.dataset.selected = isSelected ? 'false' : 'true';
+          const icon = pill.querySelector('.material-symbols-outlined');
+
+          if (!isSelected) {
+            pill.className = 'reveal-item is-visible fridge-pill inline-flex items-center gap-2 px-4 min-h-[44px] py-2 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-all duration-state-change ease-state-change cursor-pointer';
+            icon.textContent = 'check_circle';
+            icon.classList.remove('text-on-surface-variant');
+          } else {
+            pill.className = 'reveal-item is-visible fridge-pill inline-flex items-center gap-2 px-4 min-h-[44px] py-2 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-primary active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 font-label text-label-md transition-all duration-state-change ease-state-change cursor-pointer';
+            icon.textContent = 'add_circle';
+            icon.classList.add('text-on-surface-variant');
+          }
+          updateSpotlight();
+        });
+      });
+    })();
+  </script>
+
+</body></html>
